@@ -1,0 +1,127 @@
+{
+  "profiles": [
+    {
+      "updates": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+      "colorScheme": "Frostbite",
+      "font": {
+        "face": "JetBrainsMono NFM, JetBrainsMono Nerd Font Mono, JetBrains Mono",
+        "size": 11
+      },
+      "opacity": 55,
+      "useAcrylic": true,
+      "padding": "20, 16",
+      "cursorShape": "bar",
+      "scrollbarState": "hidden"
+    },
+    {
+      "updates": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+      "colorScheme": "Frostbite",
+      "font": {
+        "face": "JetBrainsMono NFM, JetBrainsMono Nerd Font Mono, JetBrains Mono",
+        "size": 11
+      },
+      "opacity": 55,
+      "useAcrylic": true,
+      "padding": "20, 16",
+      "cursorShape": "bar",
+      "scrollbarState": "hidden"
+    },
+    {
+      "guid": "{edec4018-bdf3-4c8f-b480-e60c03a02b4c}",
+      "name": "Frost Clock",
+      "tabTitle": "Frost Clock",
+      "suppressApplicationTitle": true,
+      "icon": "\u2744",
+      "commandline": "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.config\\frostbite\\frost-clock.ps1\"",
+      "colorScheme": "Frostbite",
+      "font": {
+        "face": "JetBrainsMono NFM, JetBrainsMono Nerd Font Mono, JetBrains Mono",
+        "size": 11
+      },
+      "opacity": 55,
+      "useAcrylic": true,
+      "padding": "8",
+      "scrollbarState": "hidden",
+      "closeOnExit": "always"
+    },
+    {
+      "guid": "{319f46bd-1cd0-4e6d-a985-a97cd55be14f}",
+      "name": "Frost Cava",
+      "tabTitle": "Frost Cava",
+      "suppressApplicationTitle": true,
+      "icon": "\u2744",
+      "commandline": "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.config\\frostbite\\frost-cava.ps1\"",
+      "colorScheme": "Frostbite",
+      "font": {
+        "face": "JetBrainsMono NFM, JetBrainsMono Nerd Font Mono, JetBrains Mono",
+        "size": 11
+      },
+      "opacity": 55,
+      "useAcrylic": true,
+      "padding": "16, 12",
+      "scrollbarState": "hidden",
+      "closeOnExit": "always"
+    },
+    {
+      "guid": "{9a3c7e51-2f84-4b6d-8e19-5d0f2b7c4a36}",
+      "name": "Frost Music",
+      "tabTitle": "Frost Music",
+      "suppressApplicationTitle": true,
+      "icon": "\u2744",
+      "commandline": "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.config\\frostbite\\frost-music.ps1\"",
+      "colorScheme": "Frostbite",
+      "font": {
+        "face": "JetBrainsMono NFM, JetBrainsMono Nerd Font Mono, JetBrains Mono",
+        "size": 9
+      },
+      "opacity": 55,
+      "useAcrylic": true,
+      "padding": "6",
+      "scrollbarState": "hidden",
+      "closeOnExit": "always"
+    },
+    {
+      "guid": "{c2e7a914-6b3d-4f58-a0e1-8d5f3b9c7e21}",
+      "name": "Frost Snake",
+      "tabTitle": "Frost Snake",
+      "suppressApplicationTitle": true,
+      "icon": "\u2744",
+      "commandline": "powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File \"%USERPROFILE%\\.config\\frostbite\\frost-snake.ps1\"",
+      "colorScheme": "Frostbite",
+      "font": {
+        "face": "JetBrainsMono NFM, JetBrainsMono Nerd Font Mono, JetBrains Mono",
+        "size": 11
+      },
+      "opacity": 55,
+      "useAcrylic": true,
+      "padding": "6",
+      "scrollbarState": "hidden",
+      "closeOnExit": "always"
+    }
+  ],
+  "schemes": [
+    {
+      "name": "Frostbite",
+      "background": "#0B1320",
+      "foreground": "#DFEAF5",
+      "cursorColor": "#A8D8F0",
+      "selectionBackground": "#2A4560",
+      "black": "#0B1320",
+      "red": "#E07A8A",
+      "green": "#9EE6CF",
+      "yellow": "#A8D8F0",
+      "blue": "#7FB8E0",
+      "purple": "#B7A8F0",
+      "cyan": "#8FD3E8",
+      "white": "#C9D6E3",
+      "brightBlack": "#4F6A86",
+      "brightRed": "#F09AA6",
+      "brightGreen": "#B8F0DD",
+      "brightYellow": "#CFEAF8",
+      "brightBlue": "#A8CDF0",
+      "brightPurple": "#CFC4F6",
+      "brightCyan": "#B5E6F2",
+      "brightWhite": "#FFFFFF"
+    }
+  ]
+}

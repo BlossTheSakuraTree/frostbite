@@ -1,0 +1,407 @@
+watch_stylesheet: true
+watch_config: true
+debug: false
+update_check: true
+
+tooltip:
+  offset: 6
+  blur_effect:
+    enabled: true
+    dark_mode: true
+    round_corners: true
+    round_corners_type: normal
+    border_color: "#3a5a7a"
+
+glazewm:
+  start_command: "glazewm.exe start"
+  stop_command: "glazewm.exe command wm-exit"
+  reload_command: "glazewm.exe command wm-exit && glazewm.exe start"
+
+bars:
+  winter-bar:
+    enabled: true
+    screens: ['*']
+    class_name: "yasb-bar"
+    alignment:
+      position: "top"
+      align: "center"
+    blur_effect:
+      enabled: true
+      dark_mode: true
+      round_corners: true
+      round_corners_type: normal
+      border_color: "None"
+    window_flags:
+      always_on_top: false
+      windows_app_bar: true
+      hide_on_fullscreen: true
+    dimensions:
+      width: "100%"
+      height: 36
+    padding:
+      top: 6
+      left: 10
+      bottom: 0
+      right: 10
+    animation:
+      enabled: true
+      duration: 600
+      type: fade
+    widgets:
+      left:
+        - "home"
+        - "wallpapers"
+        - "glazewm_workspaces"
+        - "glazewm_binding_mode"
+        - "glazewm_tiling_direction"
+        - "active_window"
+      center:
+        - "clock"
+      right:
+        - "media"
+        - "weather"
+        - "cpu"
+        - "memory"
+        - "volume"
+        - "systray"
+        - "power_menu"
+
+widgets:
+  home:
+    type: "yasb.home.HomeWidget"
+    options:
+      label: "<span>\uf1bb</span>"
+      menu_list:
+        - { title: "Home", path: "~" }
+        - { title: "Downloads", path: "~\\Downloads" }
+        - { title: "Documents", path: "~\\Documents" }
+        - { separator: true }
+        - { title: "Windows Settings", uri: "ms-settings:" }
+        - { title: "Terminal", command: "wt.exe" }
+      system_menu: true
+      power_menu: false
+      blur: true
+      round_corners: true
+      round_corners_type: "normal"
+      border_color: "#3a5a7a"
+      offset_top: 8
+      offset_left: 0
+      alignment: "left"
+      direction: "down"
+  windows_workspaces:
+    type: "yasb.windows_desktops.WorkspaceWidget"
+    options:
+      label_workspace_btn: "\u2022"
+      label_workspace_active_btn: "\uf2dc"
+      callbacks:
+        on_left: "activate_workspace"
+        on_middle: "do_nothing"
+        on_right: "toggle_context_menu"
+  wallpapers:
+    type: "yasb.wallpapers.WallpapersWidget"
+    options:
+      label: "<span>\uf03e</span>"
+      image_path:
+        - "C:\\Users\\YOUR_USERNAME\\Pictures\\Wallpapers"
+      change_automatically: false
+      update_interval: 1800
+      tooltip: true
+      engine:
+        enabled: true
+        animation: "diamond"
+      gallery:
+        type: "slide"
+        image_width: 260
+        orientation: "landscape"
+        image_corner_radius: 12
+        accent_color: "#a8d8f0"
+      keybindings:
+        - keys: "ctrl+alt+w"
+          action: "toggle_gallery"
+          screen: "cursor"
+      callbacks:
+        on_left: "toggle_gallery"
+        on_middle: "do_nothing"
+        on_right: "change_wallpaper"
+  glazewm_workspaces:
+    type: "glazewm.workspaces.GlazewmWorkspacesWidget"
+    options:
+      offline_label: "\uf2dc  GlazeWM is hibernating"
+      hide_if_offline: false
+      populated_label: "{name}"
+      empty_label: "{name}"
+      active_populated_label: "{name}"
+      active_empty_label: "{name}"
+      focused_populated_label: "\uf2dc {name}"
+      focused_empty_label: "\uf2dc {name}"
+      monitor_exclusive: true
+      enable_scroll_switching: true
+      reverse_scroll_direction: false
+      glazewm_server_uri: "ws://localhost:6123"
+  glazewm_binding_mode:
+    type: "glazewm.binding_mode.GlazewmBindingModeWidget"
+    options:
+      label: "<span>{icon}</span> {binding_mode}"
+      label_alt: "<span>{icon}</span> mode: {binding_mode}"
+      hide_if_no_active: true
+      label_if_no_active: ""
+      default_icon: "\uf2dc"
+      icons:
+        none: ""
+        resize: "\uf065"
+        pause: "\uf04c"
+      glazewm_server_uri: "ws://localhost:6123"
+      callbacks:
+        on_left: "next_binding_mode"
+        on_middle: "toggle_label"
+        on_right: "disable_binding_mode"
+  glazewm_tiling_direction:
+    type: "glazewm.tiling_direction.GlazewmTilingDirectionWidget"
+    options:
+      horizontal_label: "\uf07e"
+      vertical_label: "\uf07d"
+      glazewm_server_uri: "ws://localhost:6123"
+  active_window:
+    type: "yasb.active_window.ActiveWindowWidget"
+    options:
+      label: "{win[title]}"
+      label_alt: "{win[process][name]}"
+      label_no_window: "\uf2dc  quiet as snowfall"
+      label_icon: true
+      label_icon_size: 14
+      max_length: 42
+      max_length_ellipsis: "…"
+      monitor_exclusive: true
+  clock:
+    type: "yasb.clock.ClockWidget"
+    options:
+      label: "<span>\uf2dc</span> {%a %d %b  %H:%M}"
+      label_alt: "<span>\uf073</span> {%A, %d %B %Y  %H:%M:%S}"
+      locale: ""
+      update_interval: 1000
+      timezones: []
+      calendar:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "#3a5a7a"
+        alignment: "center"
+        direction: "down"
+        offset_top: 8
+        offset_left: 0
+        show_holidays: true
+        show_week_numbers: true
+        show_years: true
+        country_code: "US"
+        holiday_color: "#e07a8a"
+      callbacks:
+        on_left: "toggle_calendar"
+        on_middle: "do_nothing"
+        on_right: "toggle_label"
+  media:
+    type: "yasb.media.MediaWidget"
+    options:
+      label: "{title}{s}{artist}"
+      label_alt: "{title}"
+      separator: " · "
+      hide_empty: true
+      max_field_size:
+        label: 22
+        label_alt: 30
+      show_thumbnail: true
+      controls_only: false
+      controls_left: true
+      controls_hide: true
+      thumbnail_alpha: 85
+      thumbnail_padding: 28
+      thumbnail_corner_radius: 12
+      symmetric_corner_radius: true
+      icons:
+        prev_track: "\uf048"
+        next_track: "\uf051"
+        play: "\uf04b"
+        pause: "\uf04c"
+      callbacks:
+        on_left: "toggle_media_menu"
+        on_middle: "do_nothing"
+        on_right: "toggle_label"
+      media_menu:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "#3a5a7a"
+        alignment: "right"
+        direction: "down"
+        offset_top: 8
+        offset_left: 0
+        thumbnail_corner_radius: 10
+        thumbnail_size: 110
+        show_source: true
+        show_volume_slider: true
+      media_menu_icons:
+        play: "\uf04b"
+        pause: "\uf04c"
+        prev_track: "\uf048"
+        next_track: "\uf051"
+        mute: "\uf028"
+        unmute: "\ueee8"
+  weather:
+    type: "yasb.weather.WeatherWidget"
+    options:
+      label: "<span>{icon}</span> {temp}"
+      label_alt: "{location}  \uf2dc {daily_chance_of_snow}%  \uf2c9 {min_temp} / {max_temp}"
+      api_key: "YOUR_WEATHERAPI_KEY"
+      location: "YOUR_CITY"
+      units: "metric"
+      update_interval: 900
+      hide_decimal: true
+      show_alerts: true
+      tooltip: true
+      icons:
+        sunnyDay: "\ue30d"
+        clearNight: "\ue32b"
+        cloudyDay: "\ue312"
+        cloudyNight: "\ue311"
+        rainyDay: "\ue308"
+        rainyNight: "\ue333"
+        snowyDay: "\ue30a"
+        snowyNight: "\ue335"
+        blizzardDay: "\ue35e"
+        blizzardNight: "\ue35e"
+        foggyDay: "\ue303"
+        foggyNight: "\ue346"
+        thunderstormDay: "\ue30f"
+        thunderstormNight: "\ue338"
+        default: "\uf2dc"
+      callbacks:
+        on_left: "toggle_card"
+        on_middle: "do_nothing"
+        on_right: "toggle_label"
+      weather_card:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "#3a5a7a"
+        alignment: "right"
+        direction: "down"
+        offset_top: 8
+        icon_size: 56
+        show_hourly_forecast: true
+        time_format: "24h"
+        hourly_icon_size: 32
+        current_line_color: "#a8d8f0"
+        current_line_width: 1
+        current_line_style: "dot"
+        hourly_gradient:
+          enabled: true
+          top_color: "#a8d8f0"
+          bottom_color: "#1b2a40"
+        hourly_forecast_buttons:
+          enabled: true
+          default_view: "snow"
+          temperature_icon: "\uf2c9"
+          rain_icon: "\uf043"
+          snow_icon: "\uf2dc"
+        weather_animation:
+          enabled: true
+          snow_overrides_rain: true
+          snow_effect_intensity: 1.2
+          scale_with_chance: true
+  cpu:
+    type: "yasb.cpu.CpuWidget"
+    options:
+      label: "<span>\uf4bc</span> {info[percent][total]}%"
+      label_alt: "<span>\uf4bc</span> {info[freq][current]} MHz"
+      update_interval: 2000
+      cpu_thresholds:
+        low: 25
+        medium: 50
+        high: 85
+      callbacks:
+        on_left: "toggle_label"
+        on_middle: "do_nothing"
+        on_right: "toggle_menu"
+      menu:
+        enabled: true
+        blur: true
+        round_corners: true
+        border_color: "#3a5a7a"
+        alignment: "right"
+        direction: "down"
+        offset_top: 8
+        show_graph: true
+  memory:
+    type: "yasb.memory.MemoryWidget"
+    options:
+      label: "<span>\uefc5</span> {virtual_mem_percent}%"
+      label_alt: "<span>\uefc5</span> {virtual_mem_free} free"
+      update_interval: 5000
+      memory_thresholds:
+        low: 25
+        medium: 50
+        high: 85
+      callbacks:
+        on_left: "toggle_label"
+        on_middle: "do_nothing"
+        on_right: "toggle_menu"
+      menu:
+        enabled: true
+        blur: true
+        round_corners: true
+        border_color: "#3a5a7a"
+        alignment: "right"
+        direction: "down"
+        offset_top: 8
+        show_graph: true
+  volume:
+    type: "yasb.volume.VolumeWidget"
+    options:
+      label: "<span>{icon}</span> {level}"
+      label_alt: "{level}"
+      icons:
+        "muted": "\ueee8"
+        "10": "\uf026"
+        "30": "\uf027"
+        "60": "\uf027"
+        "100": "\uf028"
+      audio_menu:
+        blur: true
+        round_corners: true
+        round_corners_type: "normal"
+        border_color: "#3a5a7a"
+        alignment: "right"
+        direction: "down"
+        offset_top: 8
+        show_apps: true
+      callbacks:
+        on_left: "toggle_volume_menu"
+        on_middle: "do_nothing"
+        on_right: "toggle_mute"
+  systray:
+    type: "yasb.systray.SystrayWidget"
+    options:
+      class_name: "systray"
+      label_collapsed: "\uf053"
+      label_expanded: "\uf054"
+      label_position: "left"
+      icon_size: 16
+      pin_click_modifier: "alt"
+      show_unpinned: false
+      show_unpinned_button: true
+  power_menu:
+    type: "yasb.power_menu.PowerMenuWidget"
+    options:
+      label: "\uf011"
+      uptime: true
+      show_user: true
+      blur: false
+      blur_background: true
+      animation_duration: 200
+      button_row: 3
+      buttons:
+        lock: ["\uf023", "Lock"]
+        sleep: ["\uf186", "Bear mode"]
+        restart: ["\uf01e", "Restart"]
+        shutdown: ["\uf011", "Shut Down"]
+        signout: ["\uf08b", "Sign out"]
+        cancel: ["\uf00d", "Cancel"]

@@ -1,0 +1,49 @@
+theme: Surface
+styleConstants:
+  - TaskItemBackground=<AcrylicBrush TintColor="#142033" TintOpacity="0.65" FallbackColor="#D9142033" />
+  - TaskItemBorder=<LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#55DCEEFA" Offset="0" /><GradientStop Color="#00A8D8F0" Offset="1" /></LinearGradientBrush>
+  - SystemItemBackground=<AcrylicBrush TintColor="#1B2B44" TintOpacity="0.70" FallbackColor="#E01B2B44" />
+  - SystemItemBorder=<LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#77DCEEFA" Offset="0" /><GradientStop Color="#00A8D8F0" Offset="1" /></LinearGradientBrush>
+controlStyles:
+  - target: Taskbar.ExperienceToggleButton#LaunchListButton[AutomationProperties.AutomationId=StartButton]
+    styles:
+      - Visibility=Collapsed
+  - target: Grid#RootGrid > Taskbar.TaskbarBackground > Grid
+    styles:
+      - BorderThickness=1,2,1,1
+      - BorderBrush:=<LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#88DCEEFA" Offset="0" /><GradientStop Color="#443A5A7A" Offset="0.45" /><GradientStop Color="#223A5A7A" Offset="1" /></LinearGradientBrush>
+      - CornerRadius=26
+  - target: Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill
+    styles:
+      - Fill:=<WindhawkBlur BlurAmount="18" TintColor="#700B1320"/>
+  - target: Grid#IconPanel@CommonStates > Rectangle#RunningIndicator, Taskbar.TaskListLabeledButtonPanel@CommonStates > Rectangle#RunningIndicator
+    styles:
+      - Fill=#A8D8F0
+  - target: Grid#IconPanel@CommonStates > Border#BackgroundElement, Taskbar.TaskListLabeledButtonPanel@CommonStates > Border#BackgroundElement
+    styles:
+      - CornerRadius=18
+      - BorderThickness=1
+      - Margin=0,5,0,5
+      - Background@InactiveNormal:=$TaskItemBackground
+      - BorderBrush@InactiveNormal:=$TaskItemBorder
+      - Background@InactivePointerOver:=<AcrylicBrush TintColor="#2A4560" TintOpacity="0.72" FallbackColor="#E02A4560" />
+      - BorderBrush@InactivePointerOver=#99A8D8F0
+      - Background@ActiveNormal:=<AcrylicBrush TintColor="#203752" TintOpacity="0.70" FallbackColor="#E0203752" />
+      - BorderBrush@ActiveNormal=#77A8D8F0
+      - Background@ActivePointerOver:=<AcrylicBrush TintColor="#2E5070" TintOpacity="0.72" FallbackColor="#E02E5070" />
+      - BorderBrush@ActivePointerOver=#CCA8D8F0
+  - target: Taskbar.TaskListButtonPanel#ExperienceToggleButtonRootPanel > Grid > Border#BackgroundElement, Taskbar.TaskListButtonPanel#ExperienceToggleButtonRootPanel > Border#BackgroundElement, SearchUx.SearchUI.SearchButtonRootGrid#SearchBoxButtonRootPanel > Grid > Border#BackgroundElement, SearchUx.SearchUI.SearchButtonRootGrid#SearchBoxButtonRootPanel > Border#BackgroundElement
+    styles:
+      - CornerRadius=18
+      - BorderThickness=1
+      - Margin=0.75,5,0.75,5
+  - target: StackPanel#SystemTrayFrameGrid, Grid#SystemTrayFrameGrid
+    styles:
+      - CornerRadius=26,0,0,26
+      - BorderThickness=1,2,0,1
+      - BorderBrush:=<LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#88DCEEFA" Offset="0" /><GradientStop Color="#443A5A7A" Offset="0.45" /><GradientStop Color="#223A5A7A" Offset="1" /></LinearGradientBrush>
+      - Background:=<WindhawkBlur BlurAmount="18" TintColor="#700B1320" />
+themeResourceVariables:
+  - ''
+clickThroughTaskbar: 0
+xamlDiagnosticsHandling: allow

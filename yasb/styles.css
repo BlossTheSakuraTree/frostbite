@@ -1,0 +1,725 @@
+* {
+    font-family: 'JetBrainsMono NFP', 'JetBrainsMono Nerd Font Propo', 'JetBrains Mono';
+    font-size: 13px;
+    font-weight: 600;
+    color: #e6f0fa;
+}
+
+.yasb-bar {
+    padding: 0 4px;
+    margin: 0;
+    border-radius: 12px;
+    border: 1px solid rgba(168, 216, 240, 0.18);
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 rgba(11, 19, 32, 0.82),
+        stop:0.5 rgba(20, 34, 56, 0.78),
+        stop:1 rgba(11, 19, 32, 0.82));
+}
+
+.container-left,
+.container-center,
+.container-right {
+    margin: 0;
+    padding: 0;
+}
+
+.widget {
+    padding: 0 3px;
+    margin: 0;
+}
+
+.widget .widget-container {
+    background-color: rgba(20, 31, 48, 0.85);
+    border: 1px solid rgba(58, 90, 122, 0.55);
+    border-radius: 9px;
+    padding: 0 10px;
+    margin: 5px 0;
+    transition: background 200ms ease-in-out, border 200ms ease-in-out;
+}
+
+.widget .widget-container:hover {
+    background-color: rgba(30, 45, 68, 0.95);
+    border: 1px solid rgba(168, 216, 240, 0.45);
+}
+
+.widget .label {
+    padding: 0 2px;
+    color: #e6f0fa;
+}
+
+.widget .label.alt {
+    color: #a8d8f0;
+}
+
+.widget .icon {
+    color: #a8d8f0;
+    font-size: 14px;
+    padding-right: 4px;
+}
+
+.home-widget .widget-container {
+    background-color: rgba(111, 181, 154, 0.16);
+    border: 1px solid rgba(111, 181, 154, 0.45);
+    padding: 0 9px;
+}
+.home-widget .label {
+    color: #9ee6cf;
+    font-size: 15px;
+}
+.home-widget .label:hover {
+    color: #e6f0fa;
+}
+
+.home-menu {
+    background-color: rgba(11, 19, 32, 0.92);
+    padding: 6px 0;
+}
+.home-menu .menu-item {
+    padding: 6px 48px 7px 16px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #e6f0fa;
+}
+.home-menu .menu-item:hover {
+    background-color: rgba(168, 216, 240, 0.14);
+    color: #ffffff;
+}
+.home-menu .separator {
+    max-height: 1px;
+    background-color: rgba(168, 216, 240, 0.15);
+}
+
+.windows-desktops .widget-container {
+    background-color: transparent;
+    border: none;
+    padding: 0 2px;
+}
+.windows-desktops .ws-btn {
+    font-size: 13px;
+    color: #4f6a86;
+    background-color: transparent;
+    border: none;
+    padding: 0 5px;
+    margin: 0 1px;
+    border-radius: 6px;
+}
+.windows-desktops .ws-btn.populated {
+    color: #9fb3c8;
+}
+.windows-desktops .ws-btn.active {
+    color: #a8d8f0;
+    font-size: 15px;
+    background-color: rgba(168, 216, 240, 0.14);
+}
+.windows-desktops .ws-btn:hover {
+    color: #e6f0fa;
+}
+.windows-desktops .context-menu {
+    background-color: rgba(11, 19, 32, 0.95);
+    border: 1px solid #3a5a7a;
+}
+.windows-desktops .context-menu .menu-item {
+    padding: 6px 18px;
+}
+.windows-desktops .context-menu .menu-item:hover {
+    background-color: rgba(168, 216, 240, 0.14);
+}
+
+.wallpapers-widget .widget-container {
+    padding: 0 9px;
+}
+.wallpapers-widget .label,
+.wallpapers-widget .icon {
+    color: #a8d8f0;
+    font-size: 14px;
+}
+
+.glazewm-workspaces .widget-container {
+    background-color: rgba(20, 31, 48, 0.85);
+    padding: 0 4px;
+}
+.glazewm-workspaces .ws-btn {
+    font-size: 12px;
+    background-color: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 0 7px;
+    margin: 3px 1px;
+}
+.glazewm-workspaces .ws-btn.empty {
+    color: #4f6a86;
+}
+.glazewm-workspaces .ws-btn.populated {
+    color: #9fb3c8;
+}
+.glazewm-workspaces .ws-btn.active_empty,
+.glazewm-workspaces .ws-btn.active_populated {
+    color: #e6f0fa;
+    background-color: rgba(168, 216, 240, 0.10);
+}
+.glazewm-workspaces .ws-btn.focused_empty,
+.glazewm-workspaces .ws-btn.focused_populated {
+    color: #0b1320;
+    background-color: #a8d8f0;
+    font-weight: 700;
+}
+.glazewm-workspaces .ws-btn:hover,
+.glazewm-workspaces .ws-btn.empty:hover,
+.glazewm-workspaces .ws-btn.populated:hover {
+    color: #ffffff;
+    background-color: rgba(168, 216, 240, 0.22);
+}
+.glazewm-workspaces .offline-status {
+    color: #4f6a86;
+    font-style: italic;
+    padding: 0 6px;
+}
+
+.glazewm-binding-mode .widget-container {
+    background-color: rgba(242, 201, 138, 0.14);
+    border: 1px solid rgba(242, 201, 138, 0.50);
+}
+.glazewm-binding-mode .label {
+    color: #f2c98a;
+}
+.glazewm-binding-mode .icon.resize {
+    color: #f2c98a;
+}
+.glazewm-binding-mode .icon.pause {
+    color: #e07a8a;
+}
+.glazewm-binding-mode .label-offline {
+    color: #4f6a86;
+}
+
+.glazewm-tiling-direction .widget-container {
+    padding: 0 4px;
+}
+.glazewm-tiling-direction .btn {
+    color: #a8d8f0;
+    background-color: transparent;
+    border: none;
+    font-size: 13px;
+    padding: 0 6px;
+}
+.glazewm-tiling-direction .btn:hover {
+    color: #ffffff;
+}
+
+.active-window-widget .widget-container {
+    background-color: transparent;
+    border: none;
+}
+.active-window-widget .label {
+    color: #9fb3c8;
+    font-weight: 500;
+    font-style: italic;
+}
+.active-window-widget .label.alt {
+    color: #a8d8f0;
+    font-style: normal;
+}
+
+.clock-widget .widget-container {
+    background-color: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 rgba(168, 216, 240, 0.10),
+        stop:1 rgba(158, 230, 207, 0.10));
+    border: 1px solid rgba(168, 216, 240, 0.40);
+    padding: 0 14px;
+}
+.clock-widget .label {
+    color: #ffffff;
+    font-weight: 700;
+}
+.clock-widget .label span,
+.clock-widget .icon {
+    color: #a8d8f0;
+}
+
+.clock-popup.calendar {
+    background-color: rgba(11, 19, 32, 0.94);
+    padding: 12px;
+}
+.clock-popup.calendar .day-label,
+.clock-popup.calendar .month-label,
+.clock-popup.calendar .year-label {
+    color: #9fb3c8;
+    font-size: 13px;
+}
+.clock-popup.calendar .date-label {
+    color: #a8d8f0;
+    font-size: 64px;
+    font-weight: 800;
+    margin-top: -12px;
+}
+.clock-popup.calendar .calendar-table,
+.clock-popup.calendar .calendar-table::item {
+    background-color: transparent;
+    color: #e6f0fa;
+    font-size: 12px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+}
+.clock-popup.calendar .calendar-table::item:selected {
+    color: #0b1320;
+    background-color: #a8d8f0;
+    border-radius: 12px;
+}
+.clock-popup.calendar .week-label {
+    color: #4f6a86;
+    font-size: 11px;
+}
+.clock-popup.calendar .holiday-label {
+    color: #e07a8a;
+    font-size: 11px;
+}
+
+.media-widget .widget-container {
+    padding: 0;
+    border: 1px solid rgba(58, 90, 122, 0.55);
+    border-radius: 12px;
+    background-color: transparent;
+}
+.media-widget .widget-container:hover {
+    border: 1px solid rgba(168, 216, 240, 0.45);
+    background-color: transparent;
+}
+.media-widget .label {
+    color: #ffffff;
+    font-weight: 700;
+    padding: 0;
+}
+.media-widget .btn {
+    color: #a8d8f0;
+    padding: 0 4px;
+    font-size: 12px;
+}
+.media-widget .btn:hover {
+    color: #ffffff;
+}
+.media-widget .btn.disabled {
+    color: #3a5a7a;
+}
+
+.media-menu {
+    background-color: rgba(11, 19, 32, 0.94);
+    min-width: 420px;
+}
+.media-menu .title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #e6f0fa;
+}
+.media-menu .artist {
+    font-size: 12px;
+    color: #9fb3c8;
+}
+.media-menu .source {
+    font-size: 10px;
+    color: #0b1320;
+    background-color: #a8d8f0;
+    border-radius: 4px;
+    padding: 1px 6px;
+}
+.media-menu .btn {
+    color: #a8d8f0;
+    font-size: 16px;
+    padding: 4px 8px;
+}
+.media-menu .btn:hover {
+    color: #ffffff;
+}
+.media-menu .playback-time {
+    font-size: 11px;
+    color: #9fb3c8;
+}
+.media-menu .progress-slider::groove {
+    background: #1e2d44;
+    height: 4px;
+    border-radius: 2px;
+}
+.media-menu .progress-slider::sub-page {
+    background: #a8d8f0;
+    border-radius: 2px;
+}
+.media-menu .progress-slider::handle {
+    background: #e6f0fa;
+    width: 10px;
+    height: 10px;
+    margin: -3px 0;
+    border-radius: 5px;
+}
+
+.media-menu .title,
+.media-menu .artist {
+    padding-left: 12px;
+}
+.media-menu .btn.prev {
+    margin-left: 12px;
+}
+
+.media-menu .app-volume-container {
+    background-color: transparent;
+    margin-left: 6px;
+}
+.media-menu .app-volume-container .volume-slider::groove {
+    background: #1e2d44;
+    width: 4px;
+    border-radius: 2px;
+}
+.media-menu .app-volume-container .volume-slider::sub-page {
+    background: #1e2d44;
+    border-radius: 2px;
+}
+.media-menu .app-volume-container .volume-slider::add-page {
+    background: #a8d8f0;
+    border-radius: 2px;
+}
+.media-menu .app-volume-container .volume-slider::handle {
+    background: #e6f0fa;
+    height: 10px;
+    margin: 0 -3px;
+    border-radius: 5px;
+}
+.media-menu .app-volume-container .mute-button,
+.media-menu .app-volume-container .unmute-button {
+    background-color: transparent;
+    border: none;
+    color: #a8d8f0;
+    font-size: 13px;
+    padding: 4px 0 0 0;
+}
+.media-menu .app-volume-container .unmute-button {
+    color: #e07a8a;
+}
+.media-menu .app-volume-container .mute-button:hover,
+.media-menu .app-volume-container .unmute-button:hover {
+    color: #ffffff;
+}
+.media-menu .btn.disabled {
+    color: #3a5a7a;
+}
+
+.weather-widget .icon {
+    color: #e6f0fa;
+    font-size: 15px;
+}
+.weather-widget .icon.snowyDay,
+.weather-widget .icon.snowyNight,
+.weather-widget .icon.blizzardDay,
+.weather-widget .icon.blizzardNight {
+    color: #ffffff;
+}
+.weather-widget .icon.clearNight,
+.weather-widget .icon.cloudyNight {
+    color: #a8d8f0;
+}
+.weather-widget .icon.sunnyDay {
+    color: #f2c98a;
+}
+.weather-widget .icon.rainyDay,
+.weather-widget .icon.rainyNight {
+    color: #7fb8e0;
+}
+.weather-widget .icon.thunderstormDay,
+.weather-widget .icon.thunderstormNight {
+    color: #e07a8a;
+}
+
+.weather-card {
+    background-color: rgba(11, 19, 32, 0.94);
+}
+.weather-card-today .label {
+    color: #e6f0fa;
+    font-size: 12px;
+}
+.weather-card-today .label.location {
+    color: #a8d8f0;
+    font-size: 22px;
+    font-weight: 800;
+}
+.weather-card-today .label.alert {
+    color: #e07a8a;
+    background-color: rgba(224, 122, 138, 0.12);
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+.weather-card-day {
+    background-color: rgba(20, 31, 48, 0.8);
+    border: 1px solid rgba(58, 90, 122, 0.4);
+    border-radius: 8px;
+}
+.weather-card-day:hover {
+    background-color: rgba(30, 45, 68, 0.95);
+}
+.weather-card-day.active {
+    background-color: rgba(168, 216, 240, 0.16);
+    border: 1px solid rgba(168, 216, 240, 0.55);
+}
+.weather-card-day .label {
+    color: #e6f0fa;
+    font-size: 12px;
+}
+.weather-card .hourly-data {
+    color: #e6f0fa;
+    background-color: transparent;
+}
+.weather-card .hourly-data.snow {
+    color: #ffffff;
+}
+.weather-card .hourly-data-button {
+    background-color: transparent;
+    color: #4f6a86;
+    border: none;
+    border-radius: 6px;
+    padding: 2px 8px;
+}
+.weather-card .hourly-data-button.active {
+    color: #0b1320;
+    background-color: #a8d8f0;
+}
+.cpu-widget .icon,
+.memory-widget .icon {
+    color: #a8d8f0;
+}
+.cpu-widget .label.status-low,
+.memory-widget .label.status-low {
+    color: #9ee6cf;
+}
+.cpu-widget .label.status-medium,
+.memory-widget .label.status-medium {
+    color: #e6f0fa;
+}
+.cpu-widget .label.status-high,
+.memory-widget .label.status-high {
+    color: #f2c98a;
+}
+.cpu-widget .label.status-critical,
+.memory-widget .label.status-critical {
+    color: #e07a8a;
+}
+
+.cpu-popup,
+.memory-popup {
+    background-color: rgba(11, 19, 32, 0.94);
+    padding: 8px;
+}
+.cpu-popup .header .text,
+.memory-popup .header .text {
+    color: #a8d8f0;
+    font-size: 14px;
+    font-weight: 700;
+}
+.cpu-popup .header .pin-btn,
+.memory-popup .header .pin-btn {
+    background-color: transparent;
+    border: none;
+    color: #4f6a86;
+}
+.cpu-popup .header .pin-btn:hover,
+.cpu-popup .header .pin-btn.pinned,
+.memory-popup .header .pin-btn:hover,
+.memory-popup .header .pin-btn.pinned {
+    color: #a8d8f0;
+}
+.cpu-popup .cpu-graph,
+.memory-popup .memory-graph {
+    background-color: transparent;
+    color: #a8d8f0;
+}
+
+.volume-widget .icon {
+    color: #a8d8f0;
+}
+.volume-widget .label.muted,
+.volume-widget .icon.muted {
+    color: #4f6a86;
+}
+
+.audio-menu {
+    background-color: rgba(11, 19, 32, 0.94);
+    min-width: 300px;
+}
+.audio-menu .system-volume-container .volume-slider::groove {
+    background: #1e2d44;
+    height: 4px;
+    border-radius: 2px;
+}
+.audio-menu .system-volume-container .volume-slider::handle {
+    background: #a8d8f0;
+    border: 2px solid #e6f0fa;
+    width: 10px;
+    height: 10px;
+    margin: -5px 0;
+    border-radius: 7px;
+}
+.audio-menu .audio-container .device {
+    background-color: transparent;
+    border: none;
+    padding: 6px 8px;
+    margin: 2px 0;
+    font-size: 12px;
+    border-radius: 6px;
+    color: #9fb3c8;
+}
+.audio-menu .audio-container .device.selected {
+    background-color: rgba(168, 216, 240, 0.16);
+    color: #e6f0fa;
+}
+.audio-menu .audio-container .device:hover {
+    background-color: rgba(168, 216, 240, 0.10);
+}
+.audio-menu .toggle-apps {
+    background-color: transparent;
+    border: none;
+    color: #a8d8f0;
+}
+
+.systray .widget-container {
+    padding: 0 6px;
+}
+.systray .unpinned-container,
+.systray .pinned-container {
+    background: transparent;
+    border: none;
+}
+.systray .button {
+    border-radius: 5px;
+    padding: 2px 3px;
+}
+.systray .button:hover {
+    background: rgba(168, 216, 240, 0.14);
+}
+.systray .button.drag-over {
+    background: rgba(168, 216, 240, 0.25);
+}
+.systray .pinned-container.drop-target {
+    background: rgba(168, 216, 240, 0.12);
+}
+.systray .unpinned-visibility-btn {
+    color: #a8d8f0;
+    border: none;
+    background: transparent;
+}
+.systray .unpinned-visibility-btn:hover {
+    color: #e6f0fa;
+}
+
+.power-menu-widget .widget-container {
+    background-color: rgba(224, 122, 138, 0.14);
+    border: 1px solid rgba(224, 122, 138, 0.45);
+    padding: 0 10px;
+}
+.power-menu-widget .label {
+    color: #e07a8a;
+    font-size: 14px;
+}
+.power-menu-widget .label:hover {
+    color: #ffffff;
+}
+
+.power-menu-overlay {
+    background-color: rgba(5, 10, 18, 0.55);
+}
+.power-menu-overlay .uptime {
+    color: #9fb3c8;
+    font-size: 14px;
+}
+.power-menu-popup {
+    background-color: rgba(11, 19, 32, 0.94);
+    background-image: url("snowcap.png");
+    background-repeat: repeat-x;
+    background-position: top left;
+    border: 1px solid #3a5a7a;
+    border-radius: 16px;
+}
+.power-menu-popup .profile-info {
+    margin: 56px 24px 0 24px;
+}
+.power-menu-popup .buttons {
+    margin: 8px 20px 20px 20px;
+}
+.power-menu-popup .profile-info .profile-username {
+    color: #e6f0fa;
+    font-size: 20px;
+    font-weight: 700;
+}
+.power-menu-popup .profile-info .profile-account-type {
+    color: #9fb3c8;
+    font-size: 12px;
+    padding-bottom: 10px;
+}
+.power-menu-popup .profile-info .profile-email {
+    max-height: 0px;
+    min-height: 0px;
+    font-size: 1px;
+    color: transparent;
+    margin: 0;
+    padding: 0;
+}
+.power-menu-popup .button {
+    background-color: rgba(20, 31, 48, 0.9);
+    border: 1px solid rgba(58, 90, 122, 0.6);
+    border-radius: 12px;
+    min-width: 136px;
+    min-height: 100px;
+    margin: 6px;
+    padding: 0 10px;
+}
+.power-menu-popup .button.hover {
+    background-color: rgba(168, 216, 240, 0.14);
+    border: 1px solid #a8d8f0;
+}
+.power-menu-popup .button .icon {
+    color: #a8d8f0;
+    font-size: 30px;
+    padding-top: 10px;
+}
+.power-menu-popup .button .label {
+    color: #e6f0fa;
+    font-size: 12px;
+    padding: 0 4px 8px 4px;
+}
+.power-menu-popup .button.sleep .icon {
+    color: #f2c98a;
+}
+.power-menu-popup .button.shutdown .icon,
+.power-menu-popup .button.restart .icon {
+    color: #e07a8a;
+}
+.power-menu-popup .button.cancel .icon {
+    color: #9fb3c8;
+}
+
+.context-menu {
+    background-color: rgba(11, 19, 32, 0.95);
+    border: 1px solid #3a5a7a;
+    padding: 4px 0;
+    font-family: 'JetBrainsMono NFP', 'JetBrains Mono';
+}
+.context-menu::item {
+    padding: 6px 16px;
+    font-size: 12px;
+    color: #e6f0fa;
+    background: transparent;
+}
+.context-menu::item:selected {
+    background-color: rgba(168, 216, 240, 0.14);
+}
+.context-menu::separator {
+    height: 1px;
+    background: rgba(168, 216, 240, 0.15);
+    margin: 4px 8px;
+}
+
+.tooltip {
+    background-color: rgba(11, 19, 32, 0.95);
+    border: 1px solid #3a5a7a;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: #e6f0fa;
+    font-family: 'JetBrainsMono NFP', 'JetBrains Mono';
+    font-size: 12px;
+}
