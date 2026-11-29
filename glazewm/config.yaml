@@ -84,9 +84,10 @@ window_rules:
         window_class: { not_regex: 'OpusApp' }
       - window_process: { equals: 'POWERPNT' }
         window_class: { not_regex: 'PPTFrameClass' }
-  - commands: ['set-floating --centered']
+  - commands: ['set-floating --centered --width 980px --height 520px']
     match:
       - window_process: { equals: 'WindowsTerminal' }
+        window_title: { equals: 'Frost Clock' }
   - commands: ['set-floating --width 470px --height 320px --x-pos 2066 --y-pos 56']
     match:
       - window_process: { equals: 'WindowsTerminal' }

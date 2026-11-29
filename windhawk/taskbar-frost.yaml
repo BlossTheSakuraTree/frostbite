@@ -2,8 +2,8 @@ theme: Surface
 styleConstants:
   - TaskItemBackground=<AcrylicBrush TintColor="#142033" TintOpacity="0.65" FallbackColor="#D9142033" />
   - TaskItemBorder=<LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#55DCEEFA" Offset="0" /><GradientStop Color="#00A8D8F0" Offset="1" /></LinearGradientBrush>
-  - SystemItemBackground=<AcrylicBrush TintColor="#1B2B44" TintOpacity="0.70" FallbackColor="#E01B2B44" />
-  - SystemItemBorder=<LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#77DCEEFA" Offset="0" /><GradientStop Color="#00A8D8F0" Offset="1" /></LinearGradientBrush>
+  - SystemItemBackground=<AcrylicBrush TintColor="#142033" TintOpacity="0.65" FallbackColor="#D9142033" />
+  - SystemItemBorder=<LinearGradientBrush StartPoint="0,0" EndPoint="0,1"><GradientStop Color="#55DCEEFA" Offset="0" /><GradientStop Color="#00A8D8F0" Offset="1" /></LinearGradientBrush>
 controlStyles:
   - target: Taskbar.ExperienceToggleButton#LaunchListButton[AutomationProperties.AutomationId=StartButton]
     styles:
