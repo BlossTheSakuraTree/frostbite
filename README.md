@@ -2,6 +2,8 @@
 
 A winter rice for Windows 11: a frosted YASB status bar, GlazeWM tiling, a frozen glass dock, and a set of snowy terminal widgets built in PowerShell.
 
+Made for the Winter Rice Contest 2026 by Unknown Tech × SleepyCatHey ([unknowncat.cloud](https://unknowncat.cloud)).
+
 ![Desktop](screenshots/desktop.png)
 
 ### Full layout
@@ -70,7 +72,7 @@ Download **JetBrainsMono** from Nerd Fonts and install all of its variants. The 
 | `YOUR_USERNAME` | your Windows user folder name, in the wallpaper path |
 | `country_code: "US"` | your country, for calendar holidays |
 
-3. Put wallpapers in the folder you set as the wallpaper path. The `wallpapers/` folder in this repo is the place to collect them; copy its contents to that path.
+3. Copy the 12 wallpapers from `wallpapers/` (2560x1440) to the folder you set as the wallpaper path, then pick one with **Ctrl+Alt+W**.
 
 ### 3. GlazeWM
 
@@ -159,8 +161,8 @@ This removes everything the installer added, restores your previous configs and 
 - [winfetch](https://github.com/lptstr/winfetch) by lptstr
 - [cava](https://github.com/karlstav/cava) by karlstav
 - [JetBrains Mono](https://www.jetbrains.com/lp/mono/) and [Nerd Fonts](https://www.nerdfonts.com)
-
-Only add wallpapers to `wallpapers/` that you made or are allowed to share, and credit the artist.
+- Wallpapers: AI-generated for Frostbite
+- Built with help from Claude
 
 ## License
 
